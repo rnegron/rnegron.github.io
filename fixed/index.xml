@@ -9,6 +9,13 @@
 			<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
 			<atom:link href="https://raulnegron.me/fixed/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>El Callback</title>
+				<link>https://raulnegron.me/el-callback/</link>
+				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+				<guid>https://raulnegron.me/el-callback/</guid>
+				<description>&lt;p&gt;&lt;em&gt;Un podcast en español y desde Puerto Rico.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;img src=&#34;https://raulnegron.me/img/el-callback/artwork.webp&#34; width=&#34;300&#34; height=&#34;300&#34; alt=&#34;Carátula del podcast El Callback&#34;&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://gcollazo.com/&#34;&gt;Giovanni Collazo&lt;/a&gt; y Raúl Negrón-Otero, software developers por profesión, hablan sobre temas técnicos o de interés, en español y desde Puerto Rico.&lt;/p&gt;&#xA;&lt;p&gt;Publicamos un episodio nuevo cada dos semanas.&lt;/p&gt;&#xA;&lt;h2 id=&#34;suscríbete&#34;&gt;Suscríbete&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.youtube.com/@elcallback&#34;&gt;YouTube&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://podcasts.apple.com/us/podcast/el-callback/id6840132508&#34;&gt;Apple Podcasts&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://open.spotify.com/show/30LqGAfCCfqCnQTt07S8FH&#34;&gt;Spotify&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://feeds.libsyn.com/635644/rss&#34;&gt;RSS&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Más sobre el podcast en &lt;a href=&#34;https://raulnegron.me/2026/el-callback/&#34;&gt;el post de lanzamiento&lt;/a&gt;.&lt;/p&gt;&#xA;</description>
+			</item>
+			<item>
 				<title>Contact</title>
 				<link>https://raulnegron.me/contact/</link>
 				<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
